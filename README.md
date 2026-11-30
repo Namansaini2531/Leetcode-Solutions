@@ -27,3 +27,19 @@ Array/
 
 Each problem has its own folder under its pattern. When more than one solution
 is present for a problem, the files are kept together in that problem folder.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+<!---LeetCode Topics End-->
