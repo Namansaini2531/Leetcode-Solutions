@@ -42,4 +42,8 @@ is present for a problem, the files are kept together in that problem folder.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
