@@ -66,4 +66,12 @@ is present for a problem, the files are kept together in that problem folder.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
