@@ -38,6 +38,7 @@ is present for a problem, the files are kept together in that problem folder.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0412-fizz-buzz](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 ## Sliding Window
 |  |
 | ------- |
@@ -70,8 +71,13 @@ is present for a problem, the files are kept together in that problem folder.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+| [0412-fizz-buzz](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
