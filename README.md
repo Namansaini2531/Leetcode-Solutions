@@ -72,6 +72,7 @@ is present for a problem, the files are kept together in that problem folder.
 | ------- |
 | [0319-bulb-switcher](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Brainteaser
 |  |
 | ------- |
@@ -80,4 +81,8 @@ is present for a problem, the files are kept together in that problem folder.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/0412-fizz-buzz) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Namansaini2531/Leetcode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
